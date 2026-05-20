@@ -1,0 +1,8 @@
+flask
+flask-mysqldb
+PyPDF2
+reportlab
+pdfplumber
+Pillow
+fpdf
+werkzeug
